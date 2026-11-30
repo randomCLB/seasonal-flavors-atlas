@@ -215,7 +215,7 @@ Object.assign(window.LOTTERY_PROFILES,{
 });
 window.LOTTERY_PROFILES['huadu-jingtang-lotusroot']={signature:'fe5181b0',avoid:[],uncertain:['peanut','sesame','soy'],effort:1,family:'vegetable'};
 window.LOTTERY_PROFILES['xinhui-xinghuang-water-chestnut']={signature:'ba6cb839',avoid:[],effort:1,family:'vegetable',startTerm:23};
-window.LOTTERY_PROFILES['ningbo-youdai']={signature:'47563a1d',avoid:[],uncertain:['fish'],effort:1,family:'seafood'};
+window.LOTTERY_PROFILES['ningbo-youdai']={signature:'47563a1d',avoid:['seafood'],uncertain:['fish'],effort:1,family:'seafood'};
 window.LOTTERY_PROFILES['bomi-winter-muli']={signature:'93fc1358',avoid:[],uncertain:[],effort:1,family:'fruit'};
 window.LOTTERY_PROFILES['xinhui-winter-after-mandarin']={signature:'9cca474',avoid:[],uncertain:[],effort:1,family:'fruit'};
 window.LOTTERY_PROFILES['wuhua-longcun-mountain-sweet-potato']={signature:'322e9afd',avoid:[],uncertain:[],effort:1,family:'vegetable'};
@@ -499,7 +499,7 @@ Object.assign(window.LOTTERY_PROFILES,{
   "heshi-xianfenge":{"signature":"14c42a9a","avoid":["meat","seafood"],"effort":2,"family":"vegetable"},
   "xikou-xindongsun":{"signature":"89c900ec","avoid":[],"effort":1,"family":"vegetable"},
   "rongan-jingju":{"signature":"7471ed82","avoid":[],"effort":0,"family":"fruit"},
-  "sanmen-qingxie":{"signature":"e382e398","avoid":["meat"],"effort":1,"family":"seafood"}
+  "sanmen-qingxie":{"signature":"e382e398","avoid":["meat","seafood"],"effort":1,"family":"seafood"}
 });
 Object.assign(window.LOTTERY_PROFILES,{
  "gejiu-cinaobao":{"signature":"c1d00a3d","avoid":[],"effort":1,"family":"vegetable","startTerm":5},
@@ -562,7 +562,7 @@ window.LOTTERY_PROFILES['chongming-malan-head']={signature:'7a237fa4',avoid:[],e
 window.LOTTERY_PROFILES['taiwan-daxue-mullet']={signature:'91460af5',avoid:[],effort:0,family:'protein',startTerm:21};
 window.LOTTERY_PROFILES['taiwan-daxue-korean-seerfish']={signature:'d969b68a',avoid:[],effort:0,family:'protein',startTerm:22};
 window.LOTTERY_PROFILES['taiwan-daxue-eastern-striped-bonito']={signature:'fc73d22',avoid:['seafood'],effort:1,family:'seafood',startTerm:22};
-window.LOTTERY_PROFILES['gongliao-autumn-japanese-horse-mackerel']={signature:'6896a5b3',avoid:[],effort:0,family:'seafood',startTerm:17};
+window.LOTTERY_PROFILES['gongliao-autumn-japanese-horse-mackerel']={signature:'6896a5b3',avoid:['seafood'],effort:0,family:'seafood',startTerm:17};
 window.LOTTERY_PROFILES['yanqing-baleng-crisp-haitang']={signature:'eb3059d4',avoid:[],effort:0,family:'fruit',startTerm:17,senses:{signature:'5cc13716',tastes:['sweet','sour'],recipeTastes:[],textures:['crisp','juicy'],cooking:['fresh'],features:['延庆香营鲜食八棱脆海棠，2023与2026年均有九月底成熟采收记录','2026年记录的采摘期延续至十月中旬，含寒露时段']} };
 window.LOTTERY_PROFILES['wenzhou-oujiang-ziji']={signature:'56ac6d2',avoid:['seafood'],effort:2,family:'seafood',startTerm:4,senses:{signature:'77ab152b',tastes:['umami'],recipeTastes:['sour','salty'],textures:['tender'],cooking:['panfry'],features:['温州子鲚；地方资料称每年三月洄游至瓯江产卵','惊蛰为当地赏味线索；物种与捕捞来源需核对']}};
 
@@ -671,7 +671,7 @@ Object.assign(window.LOTTERY_PROFILES,{
  'weixian-frost-radish':{signature:'a273db72',avoid:[],effort:1,family:'vegetable',startTerm:19,senses:{signature:'5274461d',tastes:['sweet','spicy'],recipeTastes:[],textures:['crisp','juicy'],cooking:['fresh','stirfry'],features:['寒亭潍县地方青萝卜','不同品系的辛香和内芯颜色有差异']}}
 });
 (function(){window.LOTTERY_PROFILES['dengkou-wallace-melon']={signature:'8a6309f3',avoid:[],effort:1,family:'fruit',startTerm:13,senses:{signature:'fc242913',tastes:['sweet'],recipeTastes:[],textures:['soft','crisp','juicy'],cooking:['fresh'],features:['磴口华莱士瓜成熟期为7—8月，大暑期间被列为较佳赏味窗口','地方政府资料描述成熟果香甜多汁、软脆适度']}};})();
-(function(){window.LOTTERY_PROFILES['longyangxia-salmon']={signature:'46c5d247',avoid:[],effort:2,family:'seafood',startTerm:13,senses:{signature:'36a3074b',tastes:[],recipeTastes:[],textures:[],cooking:['steam'],features:['大暑时龙羊峡水温适宜三文鱼生长是报道线索，不是野生捕捞季','俗称三文鱼不等于已鉴定鱼种']}};})();
+(function(){window.LOTTERY_PROFILES['longyangxia-salmon']={signature:'46c5d247',avoid:['seafood'],effort:2,family:'seafood',startTerm:13,senses:{signature:'36a3074b',tastes:[],recipeTastes:[],textures:[],cooking:['steam'],features:['大暑时龙羊峡水温适宜三文鱼生长是报道线索，不是野生捕捞季','俗称三文鱼不等于已鉴定鱼种']}};})();
 (function(){window.LOTTERY_PROFILES['hejiang-late-lychee']={signature:'7980db0b',avoid:[],effort:1,family:'fruit',startTerm:13,senses:{signature:'89efdd61',tastes:['sweet'],recipeTastes:[],textures:['juicy'],cooking:['fresh'],features:['合江荔枝按品种在7—8月分期成熟','带绿、仙进奉等品种成熟时段不同']}};})();
 (function(){window.LOTTERY_PROFILES['shicheng-white-lotus']={signature:'9b2dd148',avoid:[],effort:2,family:'vegetable',startTerm:13,senses:{signature:'3a79825b',tastes:['sweet'],recipeTastes:[],textures:['soft'],cooking:['soup'],features:['石城白莲鲜莲与干莲、莲芯等商品形态需区分','地方资料描述清香甜润，未作本站试吃']}};})();
 (function(){window.LOTTERY_PROFILES['ntpc-dahan-native-yam']={signature:'540f2022',avoid:[],effort:1,family:'vegetable',startTerm:1,senses:{signature:'7614779a',tastes:[],recipeTastes:[],textures:['soft'],cooking:['soup'],features:['新北农业局记录东北角原生种山药为冬季在地农产','地方资料描述细致、滑润软Q，不是本站试吃']}};})();
@@ -750,22 +750,22 @@ window.LOTTERY_PROFILES['fuzhou-jingzhe-zhaocai']={signature:'9ed7a69f',avoid:[]
 window.LOTTERY_PROFILES['dongguan-tangxia-shixia-longan']={signature:'8a1cf69b',avoid:[],effort:0,family:'fruit',startTerm:13};
 window.LOTTERY_PROFILES['huocheng-xiangfei-crabapple']={signature:'a00921ee',avoid:[],effort:0,family:'fruit',startTerm:13};
 window.LOTTERY_PROFILES['fengxian-nanqiao-early-water-red-caltrop']={signature:'d369cc69',avoid:[],effort:0,family:'vegetable',startTerm:14,senses:{signature:'95bbc7c5',tastes:['sweet'],recipeTastes:['salty'],textures:['crisp','tender'],cooking:['stirfry','fresh'],features:['奉贤区政府2025年立秋报道记录南桥水红菱首批采收及刚成熟时的嫩口','本条仅代表2025年初采记录，不外推固定上市日期']}};
-window.LOTTERY_PROFILES['qidong-lyusi-winter-solstice-hairtail']={signature:'bcfd1bd7',avoid:['bones'],effort:1,family:'seafood',startTerm:23,senses:{signature:'68920d9e',tastes:['umami'],recipeTastes:['salty'],textures:['tender','firm'],cooking:['fry','steam','braise'],features:['南通市政府2025年冬至报道记录吕四带鱼的当地赏味节点','细嫩紧实与风味较丰腴为地方报道描述，非本站试吃']}};
+window.LOTTERY_PROFILES['qidong-lyusi-winter-solstice-hairtail']={signature:'bcfd1bd7',avoid:['bones','seafood'],effort:1,family:'seafood',startTerm:23,senses:{signature:'68920d9e',tastes:['umami'],recipeTastes:['salty'],textures:['tender','firm'],cooking:['fry','steam','braise'],features:['南通市政府2025年冬至报道记录吕四带鱼的当地赏味节点','细嫩紧实与风味较丰腴为地方报道描述，非本站试吃']}};
 window.LOTTERY_PROFILES['jiangmen-duruang-lixiang-cool-gourd']={signature:'d1b641e4',avoid:[],effort:0,family:'vegetable',startTerm:8,senses:{signature:'7b869719',tastes:['bitter','sweet'],recipeTastes:['salty'],textures:['crisp'],cooking:['stirfry','braise'],features:['江门市政府2026年立夏报道记录杜阮凉瓜最佳赏味期与先苦后甜','地方描述的肥厚、爽脆与回甘不是本站试吃']} };
 window.LOTTERY_PROFILES['shantou-donghu-charcoal-zicai']={signature:'f2ad2d46',avoid:[],effort:1,family:'vegetable',startTerm:23,senses:{signature:'4b1fded2',tastes:['umami','sweet'],recipeTastes:['salty'],textures:['crisp','soft'],cooking:['soup','roast'],features:['濠江区文旅资料记载冬至前后至立春为东湖紫菜收获佳期','炭焙酥脆与鲜香是地方资料描述，本站未试吃']}};
 window.LOTTERY_PROFILES['shantou-haojiang-liqian-dongjingwan']={signature:'1ebefb82',avoid:[],effort:1,family:'vegetable',startTerm:23,senses:{signature:'475346fb',tastes:['sweet'],recipeTastes:['sweet'],textures:['soft'],cooking:['boil'],features:['濠江区文旅资料记录里前东京丸冬至前后食用','东京薯制丸形似小西米，煮后软糯为地方资料描述']}};
 window.LOTTERY_PROFILES['enping-naji-tainung17-pineapple']={signature:'1ae593b0',avoid:[],effort:0,family:'fruit',startTerm:8,senses:{signature:'b4d78155',tastes:['sweet','sour'],recipeTastes:[],textures:['juicy','tender'],cooking:['fresh'],features:['恩平那吉金钻17号产区报道记录果眼浅、金黄多汁与削皮直食','2025、2026年地方报道覆盖初夏至盛夏采摘窗口，日期逐年变化']} };
 
-window.LOTTERY_PROFILES['suao-jingzhe-huahui']={signature:'cefa6d83',avoid:[],effort:0,family:'seafood',startTerm:4,senses:{signature:'6cc107b6',tastes:[],recipeTastes:[],textures:[],cooking:['steam'],features:['台湾农业部惊蛰苏澳渔讯列出的地方名','来源未鉴定具体鱼种，购买前需核对商品标签']}};
-window.LOTTERY_PROFILES['suao-jingzhe-muhou']={signature:'cefa6d83',avoid:[],effort:0,family:'seafood',startTerm:4,senses:{signature:'6cc107b6',tastes:[],recipeTastes:[],textures:[],cooking:['steam'],features:['台湾农业部惊蛰苏澳渔讯列出的地方名','来源未鉴定具体鱼种，购买前需核对商品标签']}};
-window.LOTTERY_PROFILES['suao-jingzhe-dingmian']={signature:'cefa6d83',avoid:[],effort:0,family:'seafood',startTerm:4,senses:{signature:'6cc107b6',tastes:[],recipeTastes:[],textures:[],cooking:['steam'],features:['台湾农业部惊蛰苏澳渔讯列出的地方名','来源未鉴定具体鱼种，购买前需核对商品标签']}};
+window.LOTTERY_PROFILES['suao-jingzhe-huahui']={signature:'cefa6d83',avoid:['seafood'],effort:0,family:'seafood',startTerm:4,senses:{signature:'6cc107b6',tastes:[],recipeTastes:[],textures:[],cooking:['steam'],features:['台湾农业部惊蛰苏澳渔讯列出的地方名','来源未鉴定具体鱼种，购买前需核对商品标签']}};
+window.LOTTERY_PROFILES['suao-jingzhe-muhou']={signature:'cefa6d83',avoid:['seafood'],effort:0,family:'seafood',startTerm:4,senses:{signature:'6cc107b6',tastes:[],recipeTastes:[],textures:[],cooking:['steam'],features:['台湾农业部惊蛰苏澳渔讯列出的地方名','来源未鉴定具体鱼种，购买前需核对商品标签']}};
+window.LOTTERY_PROFILES['suao-jingzhe-dingmian']={signature:'cefa6d83',avoid:['seafood'],effort:0,family:'seafood',startTerm:4,senses:{signature:'6cc107b6',tastes:[],recipeTastes:[],textures:[],cooking:['steam'],features:['台湾农业部惊蛰苏澳渔讯列出的地方名','来源未鉴定具体鱼种，购买前需核对商品标签']}};
 
-window.LOTTERY_PROFILES['keelung-jingzhe-jiaranyu']={signature:'cefa6d83',avoid:[],effort:0,family:'seafood',startTerm:4,senses:{signature:'6cc107b6',tastes:[],recipeTastes:[],textures:[],cooking:['steam'],features:['台湾农业部惊蛰基隆渔讯列出的地方名','来源未鉴定具体鱼种，购买前需核对商品标签']}};
-window.LOTTERY_PROFILES['keelung-jingzhe-wenyu']={signature:'cefa6d83',avoid:[],effort:0,family:'seafood',startTerm:4,senses:{signature:'6cc107b6',tastes:[],recipeTastes:[],textures:[],cooking:['steam'],features:['台湾农业部惊蛰基隆渔讯列出的地方名','来源未鉴定具体鱼种，购买前需核对商品标签']}};
+window.LOTTERY_PROFILES['keelung-jingzhe-jiaranyu']={signature:'cefa6d83',avoid:['seafood'],effort:0,family:'seafood',startTerm:4,senses:{signature:'6cc107b6',tastes:[],recipeTastes:[],textures:[],cooking:['steam'],features:['台湾农业部惊蛰基隆渔讯列出的地方名','来源未鉴定具体鱼种，购买前需核对商品标签']}};
+window.LOTTERY_PROFILES['keelung-jingzhe-wenyu']={signature:'cefa6d83',avoid:['seafood'],effort:0,family:'seafood',startTerm:4,senses:{signature:'6cc107b6',tastes:[],recipeTastes:[],textures:[],cooking:['steam'],features:['台湾农业部惊蛰基隆渔讯列出的地方名','来源未鉴定具体鱼种，购买前需核对商品标签']}};
 window.LOTTERY_PROFILES['linan-early-spring-leizun']={signature:'ed126a28',avoid:[],effort:1,family:'vegetable',startTerm:4};
 window.LOTTERY_PROFILES['tonglu-late-april-gaojie-bamboo']={signature:'e35e2234',avoid:[],effort:1,family:'vegetable',startTerm:7};
 window.LOTTERY_PROFILES['anji-xilong-baiye-first-pick']={signature:'8fc909c5',avoid:[],effort:0,family:'vegetable',startTerm:5,senses:{signature:'d40afb5c',tastes:['sweet'],recipeTastes:[],textures:['tender'],cooking:['steep'],features:['中茶协记录2025年3月25日安吉溪龙开采仪式，湖州市政府记录2024年3月28日正式开采','协会审评资料描述清鲜香气与鲜爽滋味，批次感受随等级和加工变化']}};
-window.LOTTERY_PROFILES['suao-xiaoman-flying-fish-fishery']={signature:'a9ed8caa',avoid:[],effort:1,family:'seafood',startTerm:9,senses:{signature:'511e8a31',tastes:[],recipeTastes:[],textures:[],cooking:['steam'],features:['台湾农业部小满资料列出苏澳附近海域飞鱼渔讯','来源未细分鱼种，也未提供当年渔获或风味']}};
+window.LOTTERY_PROFILES['suao-xiaoman-flying-fish-fishery']={signature:'a9ed8caa',avoid:['seafood'],effort:1,family:'seafood',startTerm:9,senses:{signature:'511e8a31',tastes:[],recipeTastes:[],textures:[],cooking:['steam'],features:['台湾农业部小满资料列出苏澳附近海域飞鱼渔讯','来源未细分鱼种，也未提供当年渔获或风味']}};
 window.LOTTERY_PROFILES['yubei-xiazhi-sugar-peach']={signature:'1e2d619f',avoid:['milk'],effort:0,family:'fruit',startTerm:11,senses:{signature:'6fb28f71',tastes:['sweet'],recipeTastes:[],textures:['crisp'],cooking:['fresh'],features:['地方报道记录渝北夏至糖桃六月中旬起熟','来源描述其硬脆，甜感随成熟度上升']}};
 window.LOTTERY_PROFILES['chaoyang-xilu-wusu-waxberry']={signature:'2a256bee',avoid:['milk'],effort:0,family:'fruit',startTerm:10,senses:{signature:'b3b81424',tastes:['sweet'],recipeTastes:[],textures:['crisp','juicy'],cooking:['fresh'],features:['汕头市农业农村局记载西胪乌酥核杨梅芒种后采收','资料描述果肉厚、质脆、核小而酥']}};
 window.LOTTERY_PROFILES['huizhou-chengkan-qingming-tea-shoot']={signature:'e7d29dcf',avoid:[],effort:1,family:'vegetable',startTerm:6,senses:{signature:'4b9aa1ee',tastes:['sweet'],recipeTastes:['salty'],textures:['tender'],cooking:['stirfry'],features:['黄山市政府记录徽州呈坎鲜茶笋清明后进入采收旺季','地方报道给出嫩笋约12—20厘米的鲜食规格']}};
