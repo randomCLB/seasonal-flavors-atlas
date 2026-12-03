@@ -1,0 +1,66 @@
+/* Shared article layout for the 節氣產地 column. Issue art belongs to its own sheet. */
+.issue-publication {
+  --issue-paper:#f6f0e3;--issue-ink:#142f2c;--issue-muted:#516059;
+  --issue-rule:#c5b9a8;--issue-accent:#87492f;
+  --issue-serif:"Songti SC","Noto Serif CJK SC","STSong","SimSun",serif;
+  --issue-sans:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif;
+  margin:0;background:var(--issue-paper);color:var(--issue-ink);font:16px/1.7 var(--issue-sans);
+}
+.issue-publication * {box-sizing:border-box}
+.issue {--issue-gutter:5.8cqw;max-width:1440px;margin:auto;container-type:inline-size;background:var(--issue-paper)}
+.issue :is(a,button,summary) {color:inherit}
+.issue a {text-decoration-thickness:1px;text-underline-offset:4px}
+.issue a:hover {text-decoration-thickness:2px}
+.issue :focus-visible {outline:2px solid #b96946;outline-offset:4px}
+.issue figure {margin:0;min-width:0}
+.issue figure img {display:block;width:100%;height:auto}
+.issue h2 {margin:0;font:600 clamp(30px,4.85cqw,71px)/1.12 var(--issue-serif);letter-spacing:-.025em;text-wrap:balance}
+.issue h3 {margin:0 0 8px;font:600 clamp(21px,2.05cqw,29px)/1.35 var(--issue-serif)}
+.issue-mast,.issue-footer {display:flex;align-items:center;justify-content:space-between;gap:10px 20px;flex-wrap:wrap}
+.issue-mast {margin:0 var(--issue-gutter);padding:17px 0;min-height:61px}
+.issue-brand {font:600 clamp(19px,2.6cqw,30px)/1.15 var(--issue-serif);letter-spacing:.2em;text-decoration:none}
+.issue-edition {font-size:12px;letter-spacing:.10em;text-decoration:none}
+.issue-grid {display:grid;grid-template-columns:15.4% minmax(0,1fr);gap:4.4cqw;padding:0 var(--issue-gutter)}
+.issue-index {position:sticky;top:20px;align-self:start;margin:54px 0 0;color:var(--issue-muted);font-size:13px}
+.issue-index-title {margin:0 0 9px;font:600 16px/1.5 var(--issue-serif);letter-spacing:.12em}
+.issue-menu summary {display:none}
+.issue-menu a {display:block;min-height:39px;padding:8px 0;border-bottom:1px solid var(--issue-rule);text-decoration:none}
+.issue-menu a:is(:hover,[aria-current=location]) {color:var(--issue-accent);text-decoration:underline}
+.issue-back-top {color:var(--issue-accent);display:inline-block;margin-top:16px}
+.issue-story {min-width:0}
+.issue-chapter,.map-source {scroll-margin-top:20px}
+.issue-kicker {margin:0 0 12px;color:var(--issue-accent);font-size:12px;font-weight:650;letter-spacing:.14em}
+.issue-prose {line-height:1.9}
+.issue-prose p {max-width:39em;margin:0 0 12px}
+.issue-prose p:last-child {margin-bottom:0}
+.issue .issue-source,.issue .issue-note {color:var(--issue-muted);font-size:12px;line-height:1.8}
+.issue .issue-source a,.issue .issue-note a {color:var(--issue-accent)}
+.issue-note {margin:10px 0 0}
+.issue h2+.issue-prose {margin-top:16px}
+.issue-fold {margin-top:20px;border-block:1px solid var(--issue-rule);padding:0 0 3px}
+.issue-fold summary {min-height:44px;padding:9px 0;cursor:pointer;font-weight:650}
+.issue-end {margin:26px 0 45px;padding:22px 0 0;border-top:1px solid var(--issue-rule);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:13px 25px}
+.issue-end h2 {font-size:clamp(26px,3.2cqw,42px)}
+.issue-end p {margin:5px 0;color:var(--issue-muted);font-size:14px}
+.issue-end .issue-kicker {color:var(--issue-accent);font-size:12px}
+.issue-actions {display:flex;flex-wrap:wrap;align-items:center;gap:9px 18px;font-size:14px}
+.issue-actions .issue-primary {background:var(--issue-ink);color:#fff8e9;min-height:44px;padding:10px 13px;text-decoration:none}
+.issue-primary span {margin-left:9px}
+.issue-share {flex-basis:100%;display:flex;gap:3px 15px;align-items:center;flex-wrap:wrap;color:var(--issue-muted);font-size:12px}
+.issue-share button {font:inherit;min-height:44px;padding:0;border:0;background:none;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.issue-share input:not([hidden]) {min-width:0;width:min(100%,670px);padding:8px;border:1px solid var(--issue-rule);font:inherit;color:var(--issue-ink);background:#fff8e9}
+.issue-footer {padding:13px var(--issue-gutter);border-top:1px solid var(--issue-rule);font-size:13px}
+.issue-footer .issue-brand {font-size:19px}
+@media (max-width:640px) {
+  .issue {--issue-gutter:6cqw}
+  .issue-mast {padding:12px 0;min-height:48px}
+  .issue-edition {font-size:10px}
+  .issue-grid {display:block}
+  .issue-index {top:0;z-index:3;margin:0 calc(-1 * var(--issue-gutter));padding:0 var(--issue-gutter);background:var(--issue-paper);border-bottom:1px solid var(--issue-rule)}
+  .issue-index-title,.issue-back-top {display:none}
+  .issue-menu summary {display:list-item;min-height:45px;padding:10px 0;color:var(--issue-ink);font-weight:650;cursor:pointer}
+  .issue-menu nav {display:flex;flex-wrap:wrap;gap:2px 16px;padding:0 0 10px}
+  .issue-menu a {min-height:40px;border:none;color:var(--issue-accent)}
+  .issue-chapter,.map-source {scroll-margin-top:57px}
+  .issue-end {margin-bottom:30px}
+}

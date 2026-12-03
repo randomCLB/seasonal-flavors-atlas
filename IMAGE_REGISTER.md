@@ -4,6 +4,9 @@
 
 | 用途 | 站内文件与尺寸 | 原始尺寸 | 作者、来源、许可 | 修改 |
 | --- | --- | --- | --- | --- |
+| 小雪东石专题，围头湾海图 | `dist/assets/dongshi-bay.webp` 1536×1024 | 本站绘制 | [Natural Earth 陆地数据](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/)（公共领域）、[晋江紫菜保护要求，第 1738 页](https://www.cnipa.gov.cn/attach/0/20250826010509.pdf#page=1738) | 概略岸线与地标产区，转为 WebP |
+| 小雪东石专题，涨退潮剖面 | `dist/assets/dongshi-tide.webp` 1432×424 | 本站绘制 | 本站绘制概念图 | 同一段滩面的水线变化示意，无实测水深 |
+| 小雪东石专题，坛紫菜生活史图版 | `dist/assets/dongshi-forms.webp` 1440×510 | 本站绘制 | [坛紫菜原始研究，图 1](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1379428/full) | 依据叶状体和壳内丝状体的描述绘制，两图比例不同 |
 | 小雪东石专题，海蛎紫菜煲菜式插画 | `dist/assets/dongshi-laver-oyster-stew.webp` 1200×800 | 1536×1024 | 本站用 OpenAI 图像工具生成，食材搭配依据[泉州地方食材记录](https://www.quanzhou.gov.cn/gastronomy/ch/scdt/sdxw/202609/t20260908_3325724.htm) | 等比缩小并转为 WebP。<details><summary>绘制提示</summary>为《时令风物》的「海蛎紫菜煲」画一张横幅食物写生。画面中心是一只朴素的闽南家用旧陶砂锅，略从上方望入清汤，细薄、皱褶、深紫黑的坛紫菜舒展在几颗去壳的小海蛎肉之间，湿润有光，锅沿有淡淡蒸气。精细钢笔线描和透明水彩，暖米色纸纹，海藻墨色、蚝肉灰白、陶土赭色，像沿海食物图鉴里的一幅观察插图。留出纸面呼吸感，主体完整，横向三比二。没有文字、标识、人物、勺子或其它配菜。</details> |
 | 广南面蒿粑，曲鼠草同种形态参考 | `dist/assets/guangnan-mianhao-cotton-weed-generic-vinayaraj-cc-by-sa-4.0.jpg` 3456×4608 | 3456×4608 | [Vinayaraj / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gnaphalium_affine_-_Cotton_Weed_on_way_from_Gangria_to_Govindghat_at_Valley_of_Flowers_National_Park_-_during_LGFC_-_VOF_2019_(6).jpg)，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 原图下载，无改动；同种异地植物实拍，仅作形态参考，不代表广南产地或食用批次 |
 | 新洲曲背湖宫灯荸荠，去皮球茎参考 | `dist/assets/xinzhou-gongdeng-water-chestnut-generic-cc0.jpg` 1920×1920 | 3000×3000 | [Fumikas Sagisavas / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Peeled_water_chestnuts.jpg)，[CC0](https://creativecommons.org/public-domain/cc0/) | 从无锡拍摄原图缩至1920×1920；展示通用去皮荸荠，不代表新洲宫灯荸荠品种或产地 |

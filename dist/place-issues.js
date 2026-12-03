@@ -8,9 +8,9 @@
     term: '小雪',
     title: '晋江东石的头水紫菜',
     location: '福建晋江 · 东石镇塔头刘村',
-    lead: '围头湾的第一割，有一年十一月已经在收，有一年到了十二月还在收。跟着网帘上的紫菜上岸，再到东石人的汤煲里看一眼。',
+    lead: '跟着养殖户到围头湾收头水，看看紫菜怎样长成，鲜菜上岸后又到了哪里。',
     path: 'places/2026-xiaoxue-dongshi.html',
-    cover: 'assets/weitou-bay.png',
+    cover: 'assets/dongshi-bay.webp',
     foodId: 'jinjiang-toushui-zicai'
   }];
 

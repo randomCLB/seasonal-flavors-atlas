@@ -1,0 +1,90 @@
+.dongshi {--sea:#102b2b;--sea-ink:#f7edda;--copper:#e3a382;--plate:#322737}
+.dongshi .frontmatter {background:var(--sea);color:var(--sea-ink)}
+.dongshi .issue-mast {border-bottom:1px solid #e2e5c057}
+.dongshi .issue-edition {color:#dcddc9}
+.dongshi .cover {display:grid;grid-template-columns:minmax(0,.76fr) minmax(0,1.28fr);align-items:center;padding:24px 3.7cqw 17px var(--issue-gutter)}
+.dongshi .cover-copy {position:relative;z-index:1;padding:15px 0;min-width:0}
+.dongshi .cover-place {margin:0 0 17px;color:var(--copper);font-size:clamp(11px,1.22cqw,14px);letter-spacing:.15em}
+.dongshi .cover h1 {margin:0 0 22px;font:600 clamp(45px,7.35cqw,107px)/1.025 var(--issue-serif);letter-spacing:-.043em}
+.dongshi .cover h1 span {display:block;white-space:nowrap}
+.dongshi .cover-key {color:#f3debd}
+.dongshi .cover-lede {margin:0 0 12px;max-width:23em;font:500 clamp(16px,1.63cqw,23px)/1.7 var(--issue-serif);color:#ebe7d2}
+.dongshi .read-on {color:#ffc6a7;font-size:13px;min-height:44px;display:inline-flex;align-items:center;gap:12px}
+.dongshi .bay-map figcaption {margin:2px 2px 0 9%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 14px;color:#c8d6c6;font-size:11px;line-height:1.55}
+.dongshi .bay-map a {color:#dfbfaa}
+.dongshi .cover-foot {margin:0 var(--issue-gutter);border-top:1px solid #e2e5c057;padding:10px 0 12px;color:#c7d5c5;font-size:12px;letter-spacing:.03em}
+.dongshi .cover-foot span {margin:0 8px}
+.dongshi :is(.opening-spread,.industry,.questions) {padding:clamp(34px,5.4cqw,75px) 0}
+.dongshi .spread-heading {display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.9fr);align-items:end;gap:2.7cqw}
+.dongshi .spread-heading p:not(.issue-kicker) {margin:0;font-size:clamp(15px,1.42cqw,18px);line-height:1.92}
+.dongshi .datelines {display:grid;grid-template-columns:1fr 1fr;gap:3.5cqw;border-top:1px solid #8f7b64;border-bottom:1px solid var(--issue-rule);margin:26px 0 0;padding:16px 0 17px}
+.dongshi .dateline {min-width:0}
+.dongshi .dateline + .dateline {border-left:1px solid var(--issue-rule);padding-left:3.2cqw}
+.dongshi .date-year {display:block;letter-spacing:.12em;font:600 15px/1.2 Georgia,serif;color:#934d33}
+.dongshi .date-day {display:block;margin:2px 0 9px;font:500 clamp(40px,6.1cqw,85px)/.96 Georgia,serif;letter-spacing:-.075em;font-variant-numeric:lining-nums tabular-nums}
+.dongshi .dateline p {margin:0 0 6px;max-width:26em;font-size:14px}
+.dongshi .dateline a,.dongshi .history-ledger a {color:var(--issue-accent);font-size:12px}
+.dongshi .tidal-spread {display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:clamp(16px,3.4cqw,34px);align-items:center;margin-top:clamp(28px,5cqw,58px)}
+.dongshi .tide-figure figcaption {display:grid;gap:6px;margin-top:7px;color:var(--issue-muted);font-size:12px;line-height:1.65}
+.dongshi .tide-labels {display:grid;grid-template-columns:1fr 1fr;gap:6%;color:var(--issue-ink);font-size:13px}
+.dongshi .science {margin:0 calc(-1 * var(--issue-gutter)) 0 -2.9cqw;padding:clamp(27px,4.1cqw,52px) var(--issue-gutter) clamp(28px,4.5cqw,58px) 2.9cqw;background:var(--plate);color:#f6ecdf}
+.dongshi .science :is(.issue-kicker,.cycle b) {color:#ffc7a7}
+.dongshi .science .spread-heading {grid-template-columns:minmax(0,1.18fr) minmax(0,.72fr)}
+.dongshi .science .spread-heading p:last-child {color:#e4d5d2}
+.dongshi .science h2 {font-size:clamp(29px,4.2cqw,62px)}
+.dongshi .science-plate {margin:12px 0 0}
+.dongshi .plate-labels {display:grid;grid-template-columns:1fr 1fr;color:#f8eadc;border-block:1px solid #eadace85}
+.dongshi .plate-labels div {padding:10px 0;min-width:0}
+.dongshi .plate-labels div+div {padding-left:20px;border-left:1px solid #eadace85}
+.dongshi .plate-labels strong {display:block;font:600 19px var(--issue-serif)}
+.dongshi .plate-labels span {display:block;margin-top:4px;color:#e0cccf;font-size:12px}
+.dongshi .cycle {padding:10px 0;margin:4px 0;display:flex;gap:4px 10px;align-items:center;flex-wrap:wrap;font-size:13px}
+.dongshi .science .issue-source {color:#e4d2d5}
+.dongshi .science .issue-source a {color:#ffe0c5}
+.dongshi .science-notes {display:grid;grid-template-columns:1fr 1fr;gap:3.5cqw;margin:24px 0 0}
+.dongshi .science-notes p {margin:0 0 7px}
+.dongshi .taxonomy {--issue-rule:#dfcbd686}
+.dongshi .taxonomy p {max-width:50em;margin:8px 0}
+.dongshi .taxonomy dl {display:grid;grid-template-columns:1fr 1fr;gap:0 19px;max-width:48em;margin:10px 0}
+.dongshi .taxonomy dl div {display:grid;grid-template-columns:2em minmax(0,1fr);gap:4px;padding:4px 0;border-bottom:1px solid #ddc7d455}
+.dongshi .taxonomy dt {color:#f4bd9f}
+.dongshi .taxonomy dd {margin:0;overflow-wrap:anywhere}
+.dongshi .industry h3 {margin-top:30px}
+.dongshi .history-ledger {list-style:none;padding:0;margin:12px 0 0;border-top:1px solid #9d8b77}
+.dongshi .history-ledger li {display:grid;grid-template-columns:minmax(93px,.25fr) minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--issue-rule)}
+.dongshi .history-year {color:var(--issue-accent);font-weight:650;font-variant-numeric:tabular-nums;font-size:14px}
+.dongshi .history-ledger h4,.dongshi .history-ledger p {margin:0 0 3px}
+.dongshi .history-ledger p {font-size:15px}
+.dongshi .village {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(24px,3.4cqw,48px);align-items:center;padding:clamp(25px,4cqw,47px) 0;border-block:1px solid var(--issue-rule)}
+.dongshi .village h2,.dongshi .questions h2 {font-size:clamp(29px,4.05cqw,59px)}
+.dongshi .supper-plate figcaption {color:var(--issue-muted);font-size:12px;padding-top:8px}
+.dongshi .questions dl {margin:16px 0 0;border-top:1px solid #9d8b77}
+.dongshi .questions dl div {display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1fr);gap:clamp(12px,3cqw,42px);padding:14px 0;border-bottom:1px solid var(--issue-rule)}
+.dongshi .questions dt {font:600 clamp(17px,1.65cqw,23px)/1.45 var(--issue-serif)}
+.dongshi .questions dd {margin:0;font-size:15px;line-height:1.85}
+.dongshi .questions dd a {display:block;color:var(--issue-accent);font-size:12px}
+.dongshi .map-source {max-width:68em;margin:0}
+@media (max-width:760px) {
+  .dongshi .cover {grid-template-columns:minmax(0,.79fr) minmax(0,1.05fr);padding-top:14px}
+  .dongshi .cover h1 {font-size:clamp(39px,8.65cqw,74px);margin-bottom:13px}
+}
+@media (max-width:640px) {
+  .dongshi .cover {display:block;padding:23px var(--issue-gutter) 8px}
+  .dongshi .cover-copy {padding:0}
+  .dongshi .cover-place {margin:0 0 11px}
+  .dongshi .cover h1 {font-size:clamp(40px,13.2cqw,71px);margin-bottom:14px}
+  .dongshi .cover-lede {max-width:32em}
+  .dongshi .bay-map {margin:6px -3.7cqw 3px}
+  .dongshi .bay-map figcaption {margin:0 4cqw;font-size:11px}
+  .dongshi .cover-foot {font-size:11px}
+  .dongshi :is(.spread-heading,.tidal-spread,.science .spread-heading,.science-notes,.village) {grid-template-columns:1fr}
+  .dongshi .spread-heading p:not(.issue-kicker) {margin-top:7px}
+  .dongshi .datelines {gap:12px}
+  .dongshi .dateline+.dateline {padding-left:12px}
+  .dongshi .dateline p {font-size:13px}
+  .dongshi .science {margin:0 calc(-1 * var(--issue-gutter));padding:28px var(--issue-gutter) 32px}
+  .dongshi .plate-labels strong {font-size:16px}
+  .dongshi .plate-labels div+div {padding-left:10px}
+  .dongshi .taxonomy dl {grid-template-columns:1fr}
+  .dongshi .questions dl div {grid-template-columns:1fr;gap:5px}
+}
