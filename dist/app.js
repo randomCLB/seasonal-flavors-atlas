@@ -79,11 +79,14 @@ function seasonHasBegun(food,event){
 function seasonFoodsFor(event){
  if(!seasonSelectionPlan){
   const pool=term=>rankSeasonFoods(chinaParts(new Date(term.time+86400000)).month,term).filter(f=>!window.FoodMedia||window.FoodMedia.hasIngredient(f));
-  const previous=termEvents[termEvents.indexOf(termWindow[0])-1];
-  const quarterKeys=termWindow.map(term=>{const {year,month}=chinaParts(new Date(term.time));return `${year}-Q${Math.ceil(month/3)}`});
-  const featuredIds=termWindow.map(term=>window.SEASON_FEATURES?.[term.index]?.foodId);
-  const lists=window.SeasonSelection.plan(termWindow.map(pool),previous?pool(previous):[],quarterKeys,featuredIds);
-  seasonSelectionPlan=new Map(termWindow.map((term,index)=>[`${term.year}-${term.index}`,lists[index]]));
+  // Seed adjacent-term rotation from an earlier edit and keep whole quarters together.
+  const lastYear=termWindow.at(-1).year;
+  const planTerms=termEvents.filter(term=>term.year>=currentTerm.year-1&&term.year<=lastYear);
+  const quarterKeys=planTerms.map(term=>{const {year,month}=chinaParts(new Date(term.time));return `${year}-Q${Math.ceil(month/3)}`});
+  const featuredIds=planTerms.map(term=>window.SEASON_FEATURES?.[term.index]?.foodId);
+  const lists=window.SeasonSelection.plan(planTerms.map(pool),[],quarterKeys,featuredIds);
+  const offset=planTerms.indexOf(termWindow[0]);
+  seasonSelectionPlan=new Map(termWindow.map((term,index)=>[`${term.year}-${term.index}`,lists[offset+index]]));
  }
  return seasonSelectionPlan.get(`${event.year}-${event.index}`)||[];
 }

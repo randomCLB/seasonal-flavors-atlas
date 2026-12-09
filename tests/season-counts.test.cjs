@@ -25,6 +25,15 @@ test('the three-year term window keeps category filters and a source-backed seas
  }
  assert.ok(new Set(heroes).size>=24);
 });
+test('the Daxue edit keeps the same foods when it becomes the current term',()=>{
+ const daxueIds=now=>{
+  const {ctx}=fixture(now);
+  return Array.from(vm.runInContext('seasonFoodsFor(termWindow.find(term=>term.year===2026&&term.index===22)).map(food=>food.id)',ctx));
+ };
+ const preview=daxueIds('2026-12-05T04:00:00Z'),inSeason=daxueIds('2026-12-09T04:00:00Z');
+ assert.deepEqual(inSeason,preview);
+ assert.ok(inSeason.length>=16&&inSeason.length<=18);
+});
 test('January keeps the autumn-to-autumn year cycle and selects the current winter term',()=>{const {ctx,nodes}=fixture('2027-01-16T04:00:00Z');vm.runInContext('renderSeason()',ctx);const selected=vm.runInContext('selectedTerm',ctx),events=vm.runInContext('termWindow',ctx);assert.equal(selected.year,2027);assert.equal(selected.index,0);assert.equal(events[0].year,2027);assert.equal(events[0].index,0);assert.ok(cardIds(nodes).includes(heroId(nodes)));assert.equal(counts(nodes).all,cardIds(nodes).length);});
 test('unfinished fishery identities remain searchable but are absent from every seasonal selection',()=>{const {ctx}=fixture(),heldIds=Object.keys(ctx.window.SeasonSelection.holds),catalogIds=new Set(ctx.window.FOODS.map(food=>food.id));for(const id of ['suao-jingzhe-huahui','suao-jingzhe-muhou','suao-jingzhe-dingmian','keelung-jingzhe-jiaranyu','keelung-jingzhe-wenyu'])assert.ok(heldIds.includes(id));const displayed=new Set(vm.runInContext('termWindow.flatMap(event=>seasonFoodsFor(event).map(food=>food.id))',ctx));for(const id of heldIds){assert.ok(catalogIds.has(id));assert.ok(!displayed.has(id));}});
 test('all details show useful optional guidance and preserve canonical recipe evidence',()=>{
