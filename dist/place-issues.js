@@ -12,6 +12,17 @@
     path: 'places/2026-xiaoxue-dongshi.html',
     cover: 'assets/dongshi-bay.webp',
     foodId: 'jinjiang-toushui-zicai'
+  }, {
+    publishedOn: '2026-12-09',
+    year: 2026,
+    term: '大雪',
+    title: '冬田里挖银条',
+    location: '河南洛阳 · 偃师岳滩村',
+    lead: '跟着岳滩农户翻开一垄沙土，找横着长的白茎。十二月中下旬到次年一月上旬，最值得问一声有没有新挖的银条。',
+    path: 'places/2026-daxue-yanshi.html',
+    cover: 'assets/yanshi-winter-field.webp',
+    coverAlt: '冬田剖面插画，细白的银条在沙土里横着生长',
+    foodId: 'yanshi-fresh-yintiao'
   }];
 
   function newestFirst() {
@@ -28,7 +39,7 @@
         <p class="place-deck">${issue.lead}</p>
         <div class="place-actions"><a class="place-primary" href="${issue.path}">读这一期 <span aria-hidden="true">→</span></a><a class="place-text-link" href="places.html">翻往期</a></div>
       </div>
-      <img class="place-cover-map" src="${issue.cover}" alt="${issue.location}位置图" width="1152" height="768" loading="lazy">
+      <img class="place-cover-map" src="${issue.cover}" alt="${issue.coverAlt || issue.location + '位置图'}" width="1152" height="768" loading="lazy">
     </div>`;
   }
 
